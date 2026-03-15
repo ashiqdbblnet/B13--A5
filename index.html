@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Issues Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadIssues()">
+
+<nav class="navbar">
+
+<h2>Issues Tracker</h2>
+
+<div>
+<input type="text" id="searchInput" placeholder="Search issue">
+<button onclick="searchIssue()">Search</button>
+</div>
+
+</nav>
+
+<div class="tabs">
+
+<button onclick="loadIssues()" id="allBtn">All</button>
+<button onclick="loadOpenIssues()" id="openBtn">Open</button>
+<button onclick="loadClosedIssues()" id="closedBtn">Closed</button>
+
+</div>
+
+<div id="issuesContainer" class="grid"></div>
+
+<div id="modal" class="modal hidden"></div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
